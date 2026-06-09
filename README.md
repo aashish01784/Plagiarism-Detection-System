@@ -1,4 +1,4 @@
-# 🔍 AI Plagiarism Detection System
+#  AI Plagiarism Detection System
 
 A powerful, AI-powered plagiarism detector built with **Streamlit**, **TF-IDF**, and **Sentence-BERT**. Upload `.txt` or `.pdf` files and instantly detect exact copies, paraphrased content, and semantic similarities.
 
@@ -8,22 +8,22 @@ A powerful, AI-powered plagiarism detector built with **Streamlit**, **TF-IDF**,
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 📄 Multi-file Upload | Upload multiple `.txt` or `.pdf` files at once |
-| 🔤 Smart Preprocessing | Lowercase, punctuation removal, stopword removal |
-| 📊 TF-IDF Analysis | Keyword-based cosine similarity with bigram support |
-| 🧠 Semantic SBERT | Sentence-BERT for paraphrase detection |
-| ⚖️ Hybrid Scoring | Weighted combination of TF-IDF + Semantic scores |
-| 🔦 Sentence Highlighting | Visually marks matched sentences in both documents |
-| 📋 Report Export | Download a full `.txt` plagiarism report |
-| ⚙️ Configurable | Adjust threshold, model weights via sidebar |
+| Multi-file Upload | Upload multiple `.txt` or `.pdf` files at once |
+| Smart Preprocessing | Lowercase, punctuation removal, stopword removal |
+| TF-IDF Analysis | Keyword-based cosine similarity with bigram support |
+| Semantic SBERT | Sentence-BERT for paraphrase detection |
+| Hybrid Scoring | Weighted combination of TF-IDF + Semantic scores |
+| Sentence Highlighting | Visually marks matched sentences in both documents |
+| Report Export | Download a full `.txt` plagiarism report |
+| Configurable | Adjust threshold, model weights via sidebar |
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -58,7 +58,7 @@ Open your browser at `http://localhost:8501`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ai-plagiarism-detector/
@@ -84,7 +84,7 @@ ai-plagiarism-detector/
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 ```
 Upload Files
@@ -121,7 +121,7 @@ Adjust these settings in the **sidebar**:
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```
 streamlit>=1.32.0
@@ -134,7 +134,7 @@ PyPDF2>=3.0.0
 
 ---
 
-## 🧪 Testing with Sample Docs
+## Testing with Sample Docs
 
 Use the provided sample documents to test:
 - `document1.txt` + `document2.txt` → **High similarity** (paraphrased content)
@@ -142,7 +142,7 @@ Use the provided sample documents to test:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repo
 2. Create a feature branch: `git checkout -b feature/your-feature`
@@ -152,13 +152,13 @@ Use the provided sample documents to test:
 
 ---
 
-## 📄 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 🙋 FAQ
+## FAQ
 
 **Q: Does it work offline?**  
 A: TF-IDF works fully offline. SBERT downloads the model (~80MB) on first run, then works offline.
